@@ -131,3 +131,7 @@ Want a different AI provider? Only `backend/records/ai_services.py` needs to cha
 ## Important notes
 - This is a local development setup. Before using real patient data in production, add user login, HTTPS, backups and review OpenAI's data-handling terms - note text and audio are sent to OpenAI.
 - AI can make mistakes. The review/flag workflow exists so a veterinarian always has the final say.
+
+# Development notes
+
+This repository is being maintained as a staged development exercise.
